@@ -163,6 +163,12 @@ flowchart LR
 
 ## Outputs
 
+PNG files are written to `--out` (default `./out`). Example run (synthetic source, `--timesteps 20`):
+
+![Forward Markov chain (top) and oracle reverse chain (bottom)](assets/forward_and_reverse_steps.png)
+
+*Top:* noise is added each Markov step. *Bottom:* sampling from \(q(x_{t-1}\mid x_t, x_0)\) with known \(x_0\) (not a neural net).
+
 | File | Description |
 |------|-------------|
 | `forward_and_reverse_steps.png` | Top: forward chain; bottom: oracle reverse |
