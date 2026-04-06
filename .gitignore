@@ -5,3 +5,6 @@ __pycache__/
 out/
 out_*/
 data/mnist/
+
+# Duplicate of assets/forward_and_reverse_steps.png when saved at repo root
+/forward_and_reverse_steps.png
